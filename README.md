@@ -24,12 +24,7 @@ focus:
 
 ## Toolbox
 
-<img src="assets/python.svg" width="44" height="44" alt="Python" title="Python">
-<img src="assets/r.svg" width="44" height="44" alt="R" title="R">
-<img src="assets/pandas.svg" width="44" height="44" alt="pandas" title="pandas">
-<img src="assets/numpy.svg" width="44" height="44" alt="NumPy" title="NumPy">
-<img src="assets/geopandas.svg" width="44" height="44" alt="GeoPandas" title="GeoPandas">
-<img src="assets/scipy.svg" width="44" height="44" alt="SciPy" title="SciPy">
+<img src="assets/python.svg" width="44" height="44" alt="Python" title="Python"> <img src="assets/r.svg" width="44" height="44" alt="R" title="R"> <img src="assets/pandas.svg" width="44" height="44" alt="pandas" title="pandas"> <img src="assets/numpy.svg" width="44" height="44" alt="NumPy" title="NumPy"> <img src="assets/geopandas.svg" width="44" height="44" alt="GeoPandas" title="GeoPandas"> <img src="assets/scipy.svg" width="44" height="44" alt="SciPy" title="SciPy">
 
 `Statistics` `CSRD & ESRS` `Double materiality`
 
