@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 600px)" srcset="assets/bannerm.webp">
-  <img src="assets/banner.webp" width="100%" alt="Cristóbal Garrigós, sustainability and environmental data">
+  <img src="assets/banner.webp" width="100%" alt="Cristóbal Garrigós, Sustainability &amp; Environmental Data. In the background, one line per year from 1980 to 2025 shows how heat is spread across European regions.">
 </picture>
 
 ## About me
@@ -33,7 +33,7 @@ focus:
 <a href="https://github.com/cristobalgarrigos-esg-data/mapre-cv">
 <picture>
   <source media="(max-width: 600px)" srcset="assets/cardm.webp">
-  <img src="assets/card.webp" width="100%" alt="MAPRE-CV: where should nature be restored first? A priority map of the Valencian Community built from open data. 1,174 km² of priority land, 8% of restorable land, in 100 m cells.">
+  <img src="assets/card.webp" width="100%" alt="MAPRE-CV: where should nature be restored first? A priority map of the Valencian Community built from open data. 1,174 km² of priority land, 8% of the land that could be restored. 501 km² hold in at least 90% of 1,024 versions.">
 </picture>
 </a>
 
